@@ -50,15 +50,15 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 ### 🔥 最新项目
 
-| 项目 | 简介 | 星标 | 更新 |
-|:-----|:-----|:----:|:----:|
-| [**PhyxAl-OSS**](https://atomgit.com/GewisLab/PhyxAl-OSS) | 大学物理实验可视化教学平台（HTML + CSS + JS） | ★ 0 | 1小时前 |
-| [**ebooks**](https://atomgit.com/GewisLab/ebooks) | 15本计算机科学必读经典电子书合集 | ★ 1 | 1天前 |
-| [**AutoPhys-Engine**](https://atomgit.com/GewisLab/AutoPhys-Engine) | 基于华为昇腾 NPU 的大学物理实验仿真平台 | ★ 0 | 1天前 |
-| [**village-app**](https://atomgit.com/GewisLab/village-app) | 基于 UniApp + Vue3 的农业病虫害识别应用 | ★ 0 | 1天前 |
-| [**qwen3_5_0.8B_ascend**](https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend) | Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（CANN 自定义算子） | ★ 2 | 4天前 |
-| [**SciForge-OSS**](https://atomgit.com/GewisLab/SciForge-OSS) | 纯 Skill 驱动的通用科学智能框架（125 个科学问题 Demo） | ★ 4 | 5天前 |
-| [**paper-extract**](https://atomgit.com/GewisLab/paper-extract) | 基于 MinerU 的文档结构拆解与问答本地桌面系统 | ★ 1 | 7天前 |
+| 项目 | 简介 | 星标 |
+|:-----|:------|:----:|
+| [**PhyxAl-OSS**](https://atomgit.com/GewisLab/PhyxAl-OSS) | 大学物理实验可视化教学平台（HTML + CSS + JS） | ★ 0 |
+| [**AutoPhys-Engine**](https://atomgit.com/GewisLab/AutoPhys-Engine) | 基于华为昇腾 NPU 的大学物理实验仿真平台 | ★ 0 |
+| [**village-app**](https://atomgit.com/GewisLab/village-app) | 基于 UniApp + Vue3 的农业病虫害识别应用 | ★ 0 |
+| [**qwen3_5_0.8B_ascend**](https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend) | Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（CANN 自定义算子） | ★ 2 |
+| [**SciForge-OSS**](https://atomgit.com/GewisLab/SciForge-OSS) | 纯 Skill 驱动的通用科学智能框架（125 个科学问题 Demo） | ★ 4 |
+| [**paper-extract**](https://atomgit.com/GewisLab/paper-extract) | 基于 MinerU 的文档结构拆解与问答本地桌面系统 | ★ 1 |
+| [**ebooks**](https://atomgit.com/GewisLab/ebooks) | 15本计算机科学必读经典电子书合集 | ★ 1 |
 
 ### ⭐ 重点项目
 
