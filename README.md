@@ -36,11 +36,19 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 <div align="center">
 
-| | |
-|:---:|:---:|
-| 🤖 **机器人感知与控制**<br>移动机器人自主导航、机械臂操控 | 👁️ **目标检测与图像分割**<br>YOLO 系列优化、实例分割 |
-| 🧠 **具身智能（VLA 模型）**<br>视觉-语言-动作统一建模 | 📈 **时序数据建模与预测**<br>时间序列分析与预测 |
-| 🔬 **科学智能（AI for Science）**<br>融合物理机理与数据驱动方法 | |
+<table width="90%">
+  <tr>
+    <td align="center" width="50%"><b>🤖 机器人感知与控制</b><br>移动机器人自主导航、机械臂操控</td>
+    <td align="center" width="50%"><b>👁️ 目标检测与图像分割</b><br>YOLO 系列优化、实例分割</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧠 具身智能（VLA 模型）</b><br>视觉-语言-动作统一建模</td>
+    <td align="center"><b>📈 时序数据建模与预测</b><br>时间序列分析与预测</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><b>🔬 科学智能（AI for Science）</b><br>融合物理机理与数据驱动方法</td>
+  </tr>
+</table>
 
 </div>
 
@@ -50,24 +58,34 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 ### 🔥 最新项目
 
-| 项目 | 简介 |
-|:-----|:------|
-| [**PhyxAl-OSS**](https://atomgit.com/GewisLab/PhyxAl-OSS) | 大学物理实验可视化教学平台（HTML + CSS + JS） |
-| [**AutoPhys-Engine**](https://atomgit.com/GewisLab/AutoPhys-Engine) | 基于华为昇腾 NPU 的大学物理实验仿真平台 |
-| [**village-app**](https://atomgit.com/GewisLab/village-app) | 基于 UniApp + Vue3 的农业病虫害识别应用 |
-| [**qwen3_5_0.8B_ascend**](https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend) | Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（CANN 自定义算子） |
-| [**SciForge-OSS**](https://atomgit.com/GewisLab/SciForge-OSS) | 纯 Skill 驱动的通用科学智能框架（125 个科学问题 Demo） |
-| [**paper-extract**](https://atomgit.com/GewisLab/paper-extract) | 基于 MinerU 的文档结构拆解与问答本地桌面系统 |
-| [**ebooks**](https://atomgit.com/GewisLab/ebooks) | 15本计算机科学必读经典电子书合集 |
+<div align="center">
+
+<table width="90%">
+  <tr><th align="left">项目</th><th align="left">简介</th></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/PhyxAl-OSS"><b>PhyxAl-OSS</b></a></td><td>大学物理实验可视化教学平台（HTML + CSS + JS）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/AutoPhys-Engine"><b>AutoPhys-Engine</b></a></td><td>基于华为昇腾 NPU 的大学物理实验仿真平台</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/village-app"><b>village-app</b></a></td><td>基于 UniApp + Vue3 的农业病虫害识别应用</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend"><b>qwen3_5_0.8B_ascend</b></a></td><td>Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（CANN 自定义算子）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/SciForge-OSS"><b>SciForge-OSS</b></a></td><td>纯 Skill 驱动的通用科学智能框架（125 个科学问题 Demo）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/paper-extract"><b>paper-extract</b></a></td><td>基于 MinerU 的文档结构拆解与问答本地桌面系统</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/ebooks"><b>ebooks</b></a></td><td>15本计算机科学必读经典电子书合集</td></tr>
+</table>
+
+</div>
 
 ### ⭐ 重点项目
 
-| 项目 | 简介 |
-|:-----|:------|
-| [**Newtons_rings**](https://atomgit.com/GewisLab/Newtons_rings) | 基于 PyTorch 的牛顿环计量物理知情计算成像框架，解决光谱退相干挑战 |
-| [**华北五省机器人田径赛**](https://atomgit.com/GewisLab/%E5%8D%8E%E5%8C%97%E4%BA%94%E7%9C%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B0%E5%BE%84) | 机器人竞赛项目——自主编写核心比赛逻辑 |
-| [**UAVDT-Dataset**](https://atomgit.com/GewisLab/UAVDT-Dataset) | 无人机目标检测与跟踪大规模基准数据集 |
-| [**同途旅游**](https://atomgit.com/GewisLab/%E5%90%8C%E9%80%94%E6%97%85%E6%B8%B8) | 打造旅行搭子新范式（Go 语言） |
+<div align="center">
+
+<table width="90%">
+  <tr><th align="left">项目</th><th align="left">简介</th></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/Newtons_rings"><b>Newtons_rings</b></a></td><td>基于 PyTorch 的牛顿环计量物理知情计算成像框架，解决光谱退相干挑战</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/%E5%8D%8E%E5%8C%97%E4%BA%94%E7%9C%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B0%E5%BE%84"><b>华北五省机器人田径赛</b></a></td><td>机器人竞赛项目——自主编写核心比赛逻辑</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/UAVDT-Dataset"><b>UAVDT-Dataset</b></a></td><td>无人机目标检测与跟踪大规模基准数据集</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/%E5%90%8C%E9%80%94%E6%97%85%E6%B8%B8"><b>同途旅游</b></a></td><td>打造旅行搭子新范式（Go 语言）</td></tr>
+</table>
+
+</div>
 
 ---
 
@@ -112,44 +130,6 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
       </td>
     </tr>
   </table>
-</div>
-
----
-
-## 🛠️ 技术栈
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-00C853?logo=yolo&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?logo=huggingface&logoColor=black)
-![LoRA](https://img.shields.io/badge/LoRA-FF6D00?logo=python&logoColor=white)
-![Ascend NPU](https://img.shields.io/badge/昇腾NPU-3DDC84?logo=huawei&logoColor=white)
-![CANN](https://img.shields.io/badge/CANN-002B5C?logo=huawei&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vuedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-</div>
-
----
-
-## 📊 组织数据
-
-<div align="center">
-
-| 指标 | 数据 |
-|:----|:----:|
-| ⭐ 总星标 | **77** |
-| 🍴 总 Fork | **8** |
-| 📦 项目总数 | **33** |
-| ⬇️ 总下载量 | **52.59 K** |
-| 👥 关注者 | **15** |
-| ✅ AtomGit 官方组织认证 | **已认证** |
-
 </div>
 
 ---
