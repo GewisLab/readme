@@ -50,24 +50,24 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 ### 🔥 最新项目
 
-| 项目 | 简介 | 星标 |
-|:-----|:------|:----:|
-| [**PhyxAl-OSS**](https://atomgit.com/GewisLab/PhyxAl-OSS) | 大学物理实验可视化教学平台（HTML + CSS + JS） | ★ 0 |
-| [**AutoPhys-Engine**](https://atomgit.com/GewisLab/AutoPhys-Engine) | 基于华为昇腾 NPU 的大学物理实验仿真平台 | ★ 0 |
-| [**village-app**](https://atomgit.com/GewisLab/village-app) | 基于 UniApp + Vue3 的农业病虫害识别应用 | ★ 0 |
-| [**qwen3_5_0.8B_ascend**](https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend) | Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（CANN 自定义算子） | ★ 2 |
-| [**SciForge-OSS**](https://atomgit.com/GewisLab/SciForge-OSS) | 纯 Skill 驱动的通用科学智能框架（125 个科学问题 Demo） | ★ 4 |
-| [**paper-extract**](https://atomgit.com/GewisLab/paper-extract) | 基于 MinerU 的文档结构拆解与问答本地桌面系统 | ★ 1 |
-| [**ebooks**](https://atomgit.com/GewisLab/ebooks) | 15本计算机科学必读经典电子书合集 | ★ 1 |
+| 项目 | 简介 |
+|:-----|:------|
+| [**PhyxAl-OSS**](https://atomgit.com/GewisLab/PhyxAl-OSS) | 大学物理实验可视化教学平台（HTML + CSS + JS） |
+| [**AutoPhys-Engine**](https://atomgit.com/GewisLab/AutoPhys-Engine) | 基于华为昇腾 NPU 的大学物理实验仿真平台 |
+| [**village-app**](https://atomgit.com/GewisLab/village-app) | 基于 UniApp + Vue3 的农业病虫害识别应用 |
+| [**qwen3_5_0.8B_ascend**](https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend) | Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（CANN 自定义算子） |
+| [**SciForge-OSS**](https://atomgit.com/GewisLab/SciForge-OSS) | 纯 Skill 驱动的通用科学智能框架（125 个科学问题 Demo） |
+| [**paper-extract**](https://atomgit.com/GewisLab/paper-extract) | 基于 MinerU 的文档结构拆解与问答本地桌面系统 |
+| [**ebooks**](https://atomgit.com/GewisLab/ebooks) | 15本计算机科学必读经典电子书合集 |
 
 ### ⭐ 重点项目
 
-| 项目 | 简介 | 星标 |
-|:-----|:-----|:----:|
-| [**Newtons_rings**](https://atomgit.com/GewisLab/Newtons_rings) | 基于 PyTorch 的牛顿环计量物理知情计算成像框架，解决光谱退相干挑战 | ★ 11 |
-| [**华北五省机器人田径赛**](https://atomgit.com/GewisLab/%E5%8D%8E%E5%8C%97%E4%BA%94%E7%9C%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B0%E5%BE%84) | 机器人竞赛项目——自主编写核心比赛逻辑 | ★ 11 |
-| [**UAVDT-Dataset**](https://atomgit.com/GewisLab/UAVDT-Dataset) | 无人机目标检测与跟踪大规模基准数据集 | ★ 3 |
-| [**同途旅游**](https://atomgit.com/GewisLab/%E5%90%8C%E9%80%94%E6%97%85%E6%B8%B8) | 打造旅行搭子新范式（Go 语言） | ★ 10 |
+| 项目 | 简介 |
+|:-----|:------|
+| [**Newtons_rings**](https://atomgit.com/GewisLab/Newtons_rings) | 基于 PyTorch 的牛顿环计量物理知情计算成像框架，解决光谱退相干挑战 |
+| [**华北五省机器人田径赛**](https://atomgit.com/GewisLab/%E5%8D%8E%E5%8C%97%E4%BA%94%E7%9C%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B0%E5%BE%84) | 机器人竞赛项目——自主编写核心比赛逻辑 |
+| [**UAVDT-Dataset**](https://atomgit.com/GewisLab/UAVDT-Dataset) | 无人机目标检测与跟踪大规模基准数据集 |
+| [**同途旅游**](https://atomgit.com/GewisLab/%E5%90%8C%E9%80%94%E6%97%85%E6%B8%B8) | 打造旅行搭子新范式（Go 语言） |
 
 ---
 
