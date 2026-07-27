@@ -36,7 +36,7 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 <div align="center">
 
-<table width="90%">
+<table style="width:100%;">
   <tr>
     <td align="center" width="50%"><b>🤖 机器人感知与控制</b><br>移动机器人自主导航、机械臂操控</td>
     <td align="center" width="50%"><b>👁️ 目标检测与图像分割</b><br>YOLO 系列优化、实例分割</td>
@@ -60,7 +60,7 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 <div align="center">
 
-<table width="90%">
+<table style="width:100%;">
   <tr><th align="left">项目</th><th align="left">简介</th></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/PhyxAl-OSS"><b>PhyxAl-OSS</b></a></td><td>大学物理实验可视化教学平台（HTML + CSS + JS）</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/AutoPhys-Engine"><b>AutoPhys-Engine</b></a></td><td>基于华为昇腾 NPU 的大学物理实验仿真平台</td></tr>
@@ -77,7 +77,7 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 <div align="center">
 
-<table width="90%">
+<table style="width:100%;">
   <tr><th align="left">项目</th><th align="left">简介</th></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/Newtons_rings"><b>Newtons_rings</b></a></td><td>基于 PyTorch 的牛顿环计量物理知情计算成像框架，解决光谱退相干挑战</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/%E5%8D%8E%E5%8C%97%E4%BA%94%E7%9C%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B0%E5%BE%84"><b>华北五省机器人田径赛</b></a></td><td>机器人竞赛项目——自主编写核心比赛逻辑</td></tr>
@@ -141,12 +141,6 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
     📧 <a href="mailto:1832259@aliyun.com"><b>1832259@aliyun.com</b></a> &nbsp;·&nbsp;
     🏠 <a href="https://atomgit.com/GewisLab"><b>atomgit.com/GewisLab</b></a> &nbsp;·&nbsp;
     🌐 <a href="https://www.tjcu.edu.cn"><b>天津商业大学</b></a>
-  </p>
-  <p>
-    <sub>📍 天津市 · 天津商业大学 &nbsp;·&nbsp; © 2026 Gewis Lab</sub>
-  </p>
-  <p>
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=GewisLab.GewisLab&left_color=gray&right_color=blue" alt="访客计数">
   </p>
 </div>
 
