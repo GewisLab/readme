@@ -1,6 +1,6 @@
 <div align="center">
   <img src="aec3b7d0-a6aa-4bba-a1d8-d9d8e02ff4e0.png" width="180" alt="Gewis Lab Logo">
-  <h1>🧪 Gewis Lab AI 研究团队</h1>
+  <h1>Gewis Lab AI 研究团队</h1>
   <p><b>天津商业大学 · 人工智能基础研究与智能系统应用团队</b></p>
 
   <!-- 徽章行 -->
@@ -65,8 +65,8 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
   <tr><td><a href="https://atomgit.com/GewisLab/PhyxAl-OSS"><b>PhyxAl-OSS</b></a></td><td>大学物理实验可视化教学平台（HTML + CSS + JS）</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/AutoPhys-Engine"><b>AutoPhys-Engine</b></a></td><td>基于华为昇腾 NPU 的大学物理实验仿真平台</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/village-app"><b>village-app</b></a></td><td>基于 UniApp + Vue3 的农业病虫害识别应用</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend"><b>qwen3_5_0.8B_ascend</b></a></td><td>Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（CANN 自定义算子）</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/SciForge-OSS"><b>SciForge-OSS</b></a></td><td>纯 Skill 驱动的通用科学智能框架（125 个科学问题 Demo）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend"><b>qwen3_5_0.8B_ascend</b></a></td><td>Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（C4-AI复赛一等奖）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/SciForge-OSS"><b>SciForge-OSS</b></a></td><td>纯 Skill 驱动的通用科学智能框架</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/paper-extract"><b>paper-extract</b></a></td><td>基于 MinerU 的文档结构拆解与问答本地桌面系统</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/ebooks"><b>ebooks</b></a></td><td>15本计算机科学必读经典电子书合集</td></tr>
 </table>
