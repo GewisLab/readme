@@ -62,13 +62,14 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 
 <table style="width:100%;">
   <tr><th align="left">项目</th><th align="left">简介</th></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/PhyxAl-OSS"><b>PhyxAl-OSS</b></a></td><td>大学物理实验可视化教学平台（HTML + CSS + JS）</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/AutoPhys-Engine"><b>AutoPhys-Engine</b></a></td><td>基于华为昇腾 NPU 的大学物理实验仿真平台</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/village-app"><b>village-app</b></a></td><td>基于 UniApp + Vue3 的农业病虫害识别应用</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend"><b>qwen3_5_0.8B_ascend</b></a></td><td>Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（C4-AI复赛一等奖）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/q1-task-bench"><b>q1-task-bench</b></a></td><td>启元 Q1 任务、动作数据集与统一 benchmark（GPU/NPU 对标）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/q1-docker"><b>q1-docker</b></a></td><td>启元 Q1 具身智能一键 Docker 栈（CPU / GPU mjlab / IsaacLab / 昇腾 NPU）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/PhyxAl-OSS"><b>PhyxAl-OSS</b></a></td><td>物理题可视化求解与动态模拟器（题面识别 → LaTeX 推导 → 交互动画）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/qwen3_5_0.8B_ascend"><b>qwen3_5_0.8B_ascend</b></a></td><td>Qwen3.5-0.8B 多模态模型华为昇腾 NPU 适配（C4-AI 复赛一等奖）</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/SciForge-OSS"><b>SciForge-OSS</b></a></td><td>纯 Skill 驱动的通用科学智能框架</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/tonypi-cli"><b>tonypi-cli</b></a></td><td>TonyPi 交互式动作调优 CLI（贝叶斯优化 + laya 本地语言解析）</td></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/paper-extract"><b>paper-extract</b></a></td><td>基于 MinerU 的文档结构拆解与问答本地桌面系统</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/ebooks"><b>ebooks</b></a></td><td>15本计算机科学必读经典电子书合集</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/ebooks"><b>ebooks</b></a></td><td>15 本计算机科学必读经典电子书合集</td></tr>
 </table>
 
 </div>
@@ -80,9 +81,13 @@ Gewis Lab 是一支隶属于 **天津商业大学（TJCU）** 的人工智能研
 <table style="width:100%;">
   <tr><th align="left">项目</th><th align="left">简介</th></tr>
   <tr><td><a href="https://atomgit.com/GewisLab/Newtons_rings"><b>Newtons_rings</b></a></td><td>基于 PyTorch 的牛顿环计量物理知情计算成像框架，解决光谱退相干挑战</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/%E5%8D%8E%E5%8C%97%E4%BA%94%E7%9C%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%94%B0%E5%BE%84"><b>华北五省机器人田径赛</b></a></td><td>机器人竞赛项目——自主编写核心比赛逻辑</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/UAVDT-Dataset"><b>UAVDT-Dataset</b></a></td><td>无人机目标检测与跟踪大规模基准数据集</td></tr>
-  <tr><td><a href="https://atomgit.com/GewisLab/%E5%90%8C%E9%80%94%E6%97%85%E6%B8%B8"><b>同途旅游</b></a></td><td>打造旅行搭子新范式（Go 语言）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/Robot-competition"><b>Robot-competition</b></a></td><td>华北五省机器人大赛巡线机器人项目（2024/2025 视觉巡线 + 面积过滤）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/hb5-robot"><b>hb5-robot</b></a></td><td>2026 华北五省机器人大赛备赛资料与源码</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/AIPLC"><b>AIPLC</b></a></td><td>AI + 工业机器人数智化监控平台</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/CP_bot"><b>CP_bot</b></a></td><td>书画工作台 / 华北五省书画机器人软件</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/ouroboros"><b>ouroboros</b></a></td><td>极简数据格式转换 CLI 工具（CSV/JSON/Parquet/Excel/HDF5）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/Hospital_java"><b>Hospital_java</b></a></td><td>医院挂号收费管理系统（Java Swing + MVC）</td></tr>
+  <tr><td><a href="https://atomgit.com/GewisLab/tongtu"><b>tongtu</b></a></td><td>同途旅游 —— 打造旅行搭子新范式（UniApp + Vue 3）</td></tr>
 </table>
 
 </div>
